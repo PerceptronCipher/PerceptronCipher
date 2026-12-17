@@ -1,144 +1,44 @@
-<!-- 🧠 Neural Glow GitHub Profile - Boluwatife Adeyemi -->
+# Adeyemi Ibrahim Boluwatife
 
-<h1 align="center">⚡ Adeyemi Boluwatife | PerceptronCipher ⚡</h1>
-<h3 align="center">AI & ML Engineer | Data Scientist | Intelligent Systems Builder</h3>
-<p align="center">"Data is my drive — I build intelligence that powers decisions."</p>
+**AI/ML Engineer | Licensed Physiotherapist**
 
----
+I build RAG, machine learning and deep learning systems end to end: data, model, API and deployment. Dev Lead at BuildON Inc. Based in Nigeria, open to remote roles.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3500&pause=1000&color=00FFFF&center=true&vCenter=true&width=600&lines=AI+Engineer+%7C+Data+Scientist;Automation+%26+ML+Specialist;Turning+Data+Into+Intelligence+Since+Day+One" alt="Typing SVG">
-</p>
+## Research
 
----
+I am moving towards computational neuroscience, with an interest in reinforcement learning for adaptive game therapy in neurological rehabilitation. I am currently studying through Neuromatch Academy's tutorials and review and implement papers in reinforcement learning and deep learning.
 
-## 👨‍💻 About Me
+## Selected projects
 
-Engineer by craft, **problem-solver by DNA** — I create **AI-driven systems** that automate decisions, optimize performance, and reveal insights that move businesses forward.  
-I don’t just analyze data — **I architect intelligence**.
+**AI Customer Support Bot** · RAG, FAISS, FastAPI, Next.js, AWS EC2
+Answers customer questions from a company's own documents. Deployed for a paying client and handed over.
 
-💡 *Data isn’t just my skill. It’s my drive, and my creative fuel.*
+**Self-Driving Arcade Racer** · Unity ML-Agents, PPO, C#
+A reinforcement learning agent trained to drive a 3D track using raycast sensors.
 
----
+**[Stroke Risk Prediction](https://github.com/PerceptronCipher/stroke-risk-ensemble-comparison)** · XGBoost, LightGBM, CatBoost
+Five-model ensemble on clinical data, optimised for recall because a missed case costs more than a false alarm.
 
-## 🎉 Fun Fact
+**[Code Review AI](https://github.com/PerceptronCipher/code-review-ai)** · FastAPI, GPT-4o, Next.js
+Returns bug reports, security flags and refactoring suggestions for pasted code.
 
-Outside of data and code, I’m an **avid reader** who believes books expand how I think about systems.  
-I’m also obsessed with automation — if it can be automated, I’ll make it happen.  
-And yes, coffee is my quiet co-founder. ☕
+**[Industry](https://industrye.xyz)** · FastAPI, Next.js, CCXT · built at BuildON
+Real-time market-making platform that pulls live exchange data and computes trading signals.
 
----
+## Skills
 
-## 🚀 Featured Projects
+- **Deep learning and RL:** PyTorch, TensorFlow, computer vision, YOLO, PPO
+- **LLMs:** RAG, LangChain, FAISS, Pinecone, Hugging Face, RAGAS
+- **Machine learning:** Scikit-learn, XGBoost, LightGBM, CatBoost
+- **Deployment:** FastAPI, Docker, AWS EC2, GitHub CI/CD, n8n
+- **Data:** Python, SQL, MongoDB, Redis, Power BI, Tableau
 
-### 🔮 [Loan Prediction & Risk Classification](https://github.com/PerceptronCipher/loan-prediction-models)
-**Goal:** Predict loan approvals for smarter, data-backed financial decisions.  
-**Stack:** Python, Scikit-learn, Pandas, Streamlit  
-**Impact:** Accelerated approval processing and reduced bias through predictive analytics.
+## Education and certifications
 
----
+- B.MR Physiotherapy, Obafemi Awolowo University
+- MIT × Microsoft AI and Machine Learning Specialization
+- Udemy × IBM Data Science Professional Certificate
 
-### 👥 [Employee Attrition Prediction](https://github.com/PerceptronCipher/employee-attrition-prediction)
-**Goal:** Identify at-risk employees to strengthen retention strategies.  
-**Stack:** Python, Scikit-learn, Matplotlib, Power BI  
-**Impact:** Enabled HR teams to act on explainable insights, improving retention outcomes.
+## Contact
 
----
-
-### 🛒 [Blinkit Retail Sales Analytics](https://github.com/PerceptronCipher/blinkit-sales-analytics)
-**Goal:** Uncover revenue patterns to optimize store strategy.  
-**Stack:** Python, SQL, Tableau, Pandas  
-**Impact:** Boosted profit forecasting and enhanced strategic decision-making.
-
----
-
-## 🔬 Current Focus & Open Source
-
-Contributing to: **Scikit-Learn**, **PyCaret**, **Deepnote Gallery**  
-Focus Areas: *Model Explainability*, *AutoML Systems*, *Agentic AI*, *Data-to-Decision Workflows*  
-Building **AI that works — not just in notebooks, but in the real world.**
-
----
-
-## 🧠 Tech Stack
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spark-E25A1C?style=for-the-badge&logo=apache-spark&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=microsoft-powerbi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SPSS-FF6F00?style=for-the-badge&logo=ibm&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Statistics-4CAF50?style=for-the-badge&logo=chartdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Automation-n8n-FF6F00?style=for-the-badge&logo=n8n&logoColor=white"/>
-</p>
-
----
-
-## 🧭 Roadmap
-
-**2025:** Deep dive into **Agentic AI**, **AutoML**, and **Data Automation Systems**  
-**2026:** Build **neural-powered web apps** that solve real-world business problems  
-
----
-
-## 💼 Why Work With Me
-
-**End-to-End Expert** – From SQL and analytics to full ML deployment.  
-**Solution-Driven** – I focus on measurable business impact, not just models.  
-**Automation Mindset** – I make workflows faster, smarter, and scalable.  
-**Clear Communicator** – I translate complex AI concepts into actionable insights.  
-
----
-
-## 🌍 Explore My Work
-
-**Interactive Dashboards:** [Dashboard Gallery](https://tinyurl.com/zzzbbaa) — bringing insights to life.  
-
-**AI & Data Showcase:** [Explore My Projects](https://tinyurl.com/Adeyemi-B) — real-world solutions powered by data.  
-
-**Kaggle Playground:** [View My Challenges](https://www.kaggle.com/adeyemmi) — where theory meets action.  
-
-> *Explore, interact, and get inspired — this is where AI comes alive.*
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PerceptronCipher&show_icons=true&theme=radical" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PerceptronCipher&layout=compact&theme=radical" height="165"/>
-</p>
-
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=PerceptronCipher&theme=radical)
-
----
-
-## 🌐 Connect With Me  
-
-<p align="center">
-  <a href="https://tinyurl.com/Adeyemi-B" target="_blank"><img src="https://img.shields.io/badge/AI_&_Data_Showcase-000?style=for-the-badge&logo=notion&logoColor=white"/></a>
-  <a href="https://github.com/PerceptronCipher" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://www.kaggle.com/adeyemmi" target="_blank"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
-  <a href="mailto:adeyemiboluwatife.olayinka@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://twitter.com/@Adeyemi_Bhowlu" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
-  <a href="https://wa.link/u8gd6x" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/ibrahim-ibrahim-74329a383" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-</p>
-
----
-
-<p align="center">"Data is the new oil — but intelligence is the fire that drives innovation."</p>
-
-
+[Email](mailto:adeyemiboluwatife.olayinka@gmail.com) · [LinkedIn](https://www.linkedin.com/in/adeyemi-ibrahim-boluwatife-74329a383) · [Kaggle](https://www.kaggle.com/adeyemmi)
