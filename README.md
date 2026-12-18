@@ -64,4 +64,4 @@ English and Yoruba (native), German (A2)
 
 ## Contact
 
-[Email](mailto:adeyemiboluwatife.olayinka@gmail.com) · [LinkedIn](https://www.linkedin.com/in/adeyemi-ibrahim-boluwatife-74329a383) · [Kaggle](https://www.kaggle.com/adeyemmi) · [X](https://twitter.com/Adeyemi_Bhowlu) · [ORCID](https://orcid.org/0009-0006-9537-3361) · [WhatsApp](https://wa.link/u8gd6x)
+[Email](mailto:adeyemiboluwatife.olayinka@gmail.com) · [LinkedIn](https://www.linkedin.com/in/adeyemi-ibrahim-boluwatife) · [Kaggle](https://www.kaggle.com/adeyemmi) · [X](https://twitter.com/Adeyemi_Bhowlu) · [ORCID](https://orcid.org/0009-0006-9537-3361) · [WhatsApp](https://wa.link/u8gd6x)
